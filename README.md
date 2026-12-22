@@ -15,7 +15,7 @@ A food planner for finding recipes, looking up packaged products and keeping a d
 
 ## Built with
 
-JavaScript (ES modules and classes), the NutriPlan REST API, SweetAlert2, HTML and Tailwind CSS
+JavaScript (ES modules and classes), the NutriPlan REST API, HTML and Tailwind CSS
 
 ## About this project
 
